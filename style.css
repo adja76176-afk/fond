@@ -1,0 +1,87 @@
+body {
+    background-color: rgb(218, 215, 215);
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.phone {
+    border: 3px solid black;
+    border-radius: 25px;
+    width: 235px;
+    height: 500px;
+    padding: 20px;
+    background-image: url(fond.jpeg);
+    background-size: 340px;
+    margin-top: 20px;
+
+}
+.trace {
+    width: 85px;
+    height: 22px;
+    background-color: black;
+    border-radius: 50px;
+    margin-left: 75px;
+    margin-top: -15px;
+
+}
+.tete {
+    display: flex;
+    gap: 25%;
+    margin-top: -15px;
+    color: white;
+}
+.icons{
+    display: flex;
+    gap: 3px;
+    margin-left: 38px;
+}
+.orange {
+    color:white;
+    font-size: 15px;
+}
+.date{
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin-top: -4px;
+}
+.heure{
+    color: white;
+    font-size: 75px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin-top: -47px;
+}
+.dateur{
+    margin-top: 5px;
+}
+.btn{
+    display: flex;
+    gap: 150px;
+    margin-top: 300px;
+    margin-left: 10px;
+   
+}
+.btn i{
+    border-radius: 50%;
+     width: 23px;
+    height: 23px;
+    background-color: rgb(92, 90, 90);
+    text-align: center;
+    padding: 8px;
+}
+.barre{
+    width: 110px;
+    height: 4px;
+    background-color: white;
+    border-radius: 12px;
+    margin-left: 70px;
+    margin-top: 5px;
+}
